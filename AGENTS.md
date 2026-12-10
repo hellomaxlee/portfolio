@@ -117,7 +117,7 @@ Rules that outrank any design idea or feature request.
 - `src/components/`: `NetworkMap` (hero diagram) and `ProjectCard`
 - `src/layouts/Base.astro`: the document shell
 - `src/styles/tokens.css`: the design tokens; `src/styles/global.css`: base styles
-- `public/`: favicon, portrait, and the Life Dashboard screens image
+- `public/`: favicon, portrait (`max.jpg`), and the eight Life Dashboard screen images in `public/life-dashboard/`
 - `.github/workflows/deploy.yml`: build and deploy to GitHub Pages
 - `notes.txt`: design decisions and critical assumptions; document every one here
 - `CHANGELOG.md`: one dated entry per push, newest first
