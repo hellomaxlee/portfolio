@@ -287,16 +287,16 @@ const tall: Layout = {
 
 // The draw easing, and its inverse so a station appears as its line arrives.
 const EASE = [0.4, 0, 0.3, 1] as const;
-function timeAtProgress(p: number): number {
-  const bez = (s: number, a: number, b: number) => 3 * (1 - s) ** 2 * s * a + 3 * (1 - s) * s ** 2 * b + s ** 3;
+function timeAtProgress(progress: number): number {
+  const bezier = (s: number, a: number, b: number) => 3 * (1 - s) ** 2 * s * a + 3 * (1 - s) * s ** 2 * b + s ** 3;
   let lo = 0;
   let hi = 1;
   for (let i = 0; i < 24; i++) {
     const mid = (lo + hi) / 2;
-    if (bez(mid, EASE[1], EASE[3]) < p) lo = mid;
+    if (bezier(mid, EASE[1], EASE[3]) < progress) lo = mid;
     else hi = mid;
   }
-  return bez(lo, EASE[0], EASE[2]);
+  return bezier(lo, EASE[0], EASE[2]);
 }
 
 const WORK_START = 80;
@@ -334,7 +334,7 @@ function render(layout: Layout) {
     const cx = (a[0] + b[0]) / 2;
     const cy = (a[1] + b[1]) / 2;
     const half = CAPSULE_W / 2 + (station.hub ? HUB_EXTRA / 2 : 0);
-    const sym = {
+    const symbol = {
       x0: Math.min(a[0], b[0]) - half,
       x1: Math.max(a[0], b[0]) + half,
       y0: Math.min(a[1], b[1]) - half,
@@ -350,7 +350,7 @@ function render(layout: Layout) {
         : []),
     ];
     let y = 0;
-    const laid = rows.map((row, i) => {
+    const laidRows = rows.map((row, i) => {
       if (i > 0) y += row.isNote && !rows[i - 1].isNote ? row.size * 1.4 : row.size * 1.2;
       return { ...row, y };
     });
@@ -358,27 +358,27 @@ function render(layout: Layout) {
     const bottom = y + 0.24 * rows[rows.length - 1].size;
     const gap = 8;
     let baseline: number;
-    if (place.side === 'above') baseline = sym.y0 - gap - bottom;
-    else if (place.side === 'below') baseline = sym.y1 + gap - capTop;
+    if (place.side === 'above') baseline = symbol.y0 - gap - bottom;
+    else if (place.side === 'below') baseline = symbol.y1 + gap - capTop;
     else baseline = cy - (capTop + bottom) / 2 + (place.shift ?? 0);
 
     const anchor = place.side === 'right' ? 'start' : place.side === 'left' ? 'end' : 'middle';
-    const tx = place.side === 'right' ? sym.x1 + gap : place.side === 'left' ? sym.x0 - gap : cx;
+    const textX = place.side === 'right' ? symbol.x1 + gap : place.side === 'left' ? symbol.x0 - gap : cx;
 
     // Approximate text extent, only for the hit and highlight rectangle.
     const textWidth = Math.max(...rows.map((r) => r.text.length * r.size * 0.5));
-    const tx0 = anchor === 'start' ? tx : anchor === 'end' ? tx - textWidth : tx - textWidth / 2;
+    const textLeft = anchor === 'start' ? textX : anchor === 'end' ? textX - textWidth : textX - textWidth / 2;
     const hit = {
-      x: Math.max(1, Math.min(sym.x0, tx0) - 5),
-      y: Math.min(sym.y0, baseline + capTop) - 6,
-      x1: Math.min(layout.width - 1, Math.max(sym.x1, tx0 + textWidth) + 5),
-      y1: Math.max(sym.y1, baseline + bottom) + 6,
+      x: Math.max(1, Math.min(symbol.x0, textLeft) - 5),
+      y: Math.min(symbol.y0, baseline + capTop) - 6,
+      x1: Math.min(layout.width - 1, Math.max(symbol.x1, textLeft + textWidth) + 5),
+      y1: Math.max(symbol.y1, baseline + bottom) + 6,
     };
 
-    const at = Math.min(
+    const revealAt = Math.min(
       ...station.lines.map((id) => {
-        const p = progressAt(layout.routes[id], id === station.lines[0] ? a : b);
-        return start[id] + timeAtProgress(p) * (ARRIVAL - start[id]);
+        const progress = progressAt(layout.routes[id], id === station.lines[0] ? a : b);
+        return start[id] + timeAtProgress(progress) * (ARRIVAL - start[id]);
       }),
     );
 
@@ -394,9 +394,9 @@ function render(layout: Layout) {
       // 1 when any of this station's lines is the one in focus.
       mine: `max(${station.lines.map((id) => `var(--nm-${id}, 0)`).join(', ')})`,
       trace: `M${a[0]} ${a[1]} L${b[0]} ${b[1]}`,
-      text: { x: round(tx), anchor, rows: laid.map((r) => ({ ...r, y: round(baseline + r.y) })) },
+      text: { x: round(textX), anchor, rows: laidRows.map((r) => ({ ...r, y: round(baseline + r.y) })) },
       hit: { x: round(hit.x), y: round(hit.y), width: round(hit.x1 - hit.x), height: round(hit.y1 - hit.y) },
-      at: Math.round(at),
+      at: Math.round(revealAt),
     };
   });
 

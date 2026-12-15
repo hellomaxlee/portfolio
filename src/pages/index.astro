@@ -5,19 +5,19 @@ import NetworkMap from '../components/NetworkMap.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
-const built = projects.filter((p) => p.data.kind === 'built');
+const built = projects.filter((project) => project.data.kind === 'built');
 const quests = await Promise.all(
   projects
-    .filter((p) => p.data.kind === 'quest')
-    .map(async (p) => ({ ...p, Content: (await render(p)).Content })),
+    .filter((project) => project.data.kind === 'quest')
+    .map(async (project) => ({ ...project, Content: (await render(project)).Content })),
 );
 
 // Wide screens place each entry left or right of the line. An entry starts on its own row and
 // runs until the next entry on its side; the heading block does the same on the left.
 const lastRow = quests.length + 1;
-const sides = quests.map((q) => q.data.side);
+const sides = quests.map((quest) => quest.data.side);
 const spans = sides.map((side, i) => {
-  const next = sides.findIndex((s, j) => j > i && s === side);
+  const next = sides.findIndex((otherSide, j) => j > i && otherSide === side);
   return (next === -1 ? lastRow : next) - i;
 });
 const firstLeft = sides.indexOf('left');
@@ -81,8 +81,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <p>
           I'm an analyst at <a href="https://www.brattle.com/" rel="noopener">The Brattle Group</a>,
           an economic consulting firm, and work on complex competition, consumer protection, and
-          transportation litigation cases. I also help the firm test where AI tools are worth
-          using.
+          transportation litigation cases. Much of that draws on cutting-edge data science and
+          engineering. I also help the firm test where AI tools are worth using.
         </p>
         <p>
           Before that I spent one summer at the <a href="https://www.consumerfinance.gov/" rel="noopener">Consumer Financial Protection Bureau</a>,

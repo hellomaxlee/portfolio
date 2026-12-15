@@ -2,6 +2,10 @@
 
 Newest first. One dated entry per push.
 
+## 2026-12-15
+- The work paragraph adds a sentence: much of the case work draws on cutting-edge data science
+  and engineering.
+
 ## 2026-11-22
 - StationScope is a plain card with an outline in the three line colours; the dark ground, glow,
   and link pill are gone.
