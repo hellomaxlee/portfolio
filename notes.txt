@@ -14,7 +14,8 @@
   Washington (a summer at the CFPB, the Smithsonian visits), New York (Brattle, StationScope,
   Hide and Seek; all three are named on the map, Max, 2026-11-22). The map carries no dates.
 - The Life Dashboard strip is rendered from that project's sample fixture, not from real data.
-- The portrait is Max's GitHub profile picture, copied to `public/max.jpg`.
+- The portrait is Max's GitHub profile picture, copied to `public/max.jpg`. It is shown at 11rem
+  (176 px) a side; the source is 460 px, so 14rem is the most it can take and stay sharp at 2x.
 
 ## Design decisions
 - A quiet editorial page set in one family, IBM Plex Sans (Max, 2026-11-20: the serif headings
