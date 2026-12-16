@@ -3,6 +3,11 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-15
+- The StationScope card ends with the two prizes the first version won at HackNYU in November 2025.
+- The Amtrak entry says the longest ride took about 48 hours, in the past tense like the rest.
+- The portrait is 11rem a side, up from 9rem. The 460 px source still covers it at 2x.
+
+## 2026-12-15
 - The work paragraph adds a sentence: much of the case work draws on cutting-edge data science
   and engineering techniques.
 
