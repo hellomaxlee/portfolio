@@ -3,6 +3,10 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-15
+- Copy audit: one Life Dashboard image description used a British spelling; it now matches the
+  American spelling of the rest of the page.
+
+## 2026-12-15
 - The StationScope card ends with the two prizes the first version won at HackNYU in November 2025.
 - The Amtrak entry says the longest ride took about 48 hours, in the past tense like the rest.
 - The portrait is 11rem a side, up from 9rem. The 460 px source still covers it at 2x.
