@@ -3,6 +3,10 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-15
+- The Amtrak entry says how twelve legs fit a ten-ride pass: ten on the pass, two on separate
+  tickets.
+
+## 2026-12-15
 - Copy audit: one Life Dashboard image description used a British spelling; it now matches the
   American spelling of the rest of the page.
 
