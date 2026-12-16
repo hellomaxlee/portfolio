@@ -100,6 +100,3 @@
   ground. The favicon stays pine and wheat.
 - No other client JavaScript. All motion is CSS and stops under `prefers-reduced-motion`.
 - The site is served from `/portfolio` on GitHub Pages; internal URLs use `BASE_URL`.
-- Software cards name their main languages in brackets after the title, from the `stack` field
-  of each project file. The values follow each repository's GitHub language breakdown
-  (2026-12-15): StationScope is mostly TypeScript with Python second; the other two are Python.

@@ -2,7 +2,6 @@
 title: Life Dashboard
 kind: built
 order: 3
-stack: [Python]
 full: true
 panels:
   - { src: life-dashboard/today.png, alt: "Today: 7.4 hours of sleep, workout done, 8,412 steps" }

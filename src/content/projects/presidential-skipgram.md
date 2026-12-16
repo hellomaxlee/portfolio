@@ -2,7 +2,6 @@
 title: Presidential Word Vectors
 kind: built
 order: 2
-stack: [Python]
 links:
   - label: Code
     href: https://github.com/hellomaxlee/presidential-skipgram

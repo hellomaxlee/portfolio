@@ -3,10 +3,6 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-15
-- Each software card names its main languages in brackets after the title: StationScope
-  [TypeScript, Python], Presidential Word Vectors [Python], Life Dashboard [Python].
-
-## 2026-12-15
 - The Amtrak entry says how twelve legs fit a ten-ride pass: ten on the pass, two on separate
   tickets.
 
