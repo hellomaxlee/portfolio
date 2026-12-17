@@ -2,6 +2,9 @@
 
 Newest first. One dated entry per push.
 
+## 2026-12-17
+- The headline and the page description say Max builds apps as a hobby, in place of "on the side".
+
 ## 2026-12-15
 - The Amtrak entry says how twelve legs fit a ten-ride pass: ten on the pass, two on separate
   tickets.
