@@ -14,18 +14,18 @@ My personal website. One static page built with Astro.
 
 ```mermaid
 flowchart LR
-    MD["src/content/projects/*.md"] --> Schema[src/content.config.ts collection schema]
-    Schema --> Page[src/pages/index.astro]
-    Map[src/components/NetworkMap.astro] --> Page
-    Card[src/components/ProjectCard.astro] --> Page
-    Base["src/layouts/Base.astro: shell + inline palette script"] --> Page
-    CSS[src/styles/tokens.css + global.css] --> Base
-    Public["public/: favicon, portrait, life-dashboard screens"] --> Build
-    Page --> Build["bun run build (astro build)"]
-    P404[src/pages/404.astro] --> Build
-    Build --> Dist[(dist/)]
-    Dist --> Actions[".github/workflows/deploy.yml on push to main"]
-    Actions --> Pages[GitHub Pages, served under /portfolio]
+    MD["Project<br/>Markdown"] --> Schema["Collection<br/>schema"]
+    Schema --> Page["Index page"]
+    Map["Network map"] --> Page
+    Card["Project card"] --> Page
+    Base["Base layout"] --> Page
+    CSS["Style tokens"] --> Base
+    Public["Public<br/>assets"] --> Build["Astro build"]
+    Page --> Build
+    P404["404 page"] --> Build
+    Build --> Dist[("dist")]
+    Dist --> Actions["GitHub<br/>Actions"]
+    Actions --> Pages["GitHub<br/>Pages"]
 ```
 
 ## Stack
