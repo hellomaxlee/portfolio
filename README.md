@@ -1,6 +1,14 @@
-# portfolio
+# Portfolio
 
-Max Lee's personal website. One static page built with Astro. The only client JavaScript is one short inline script in `src/layouts/Base.astro` that picks the colour palette on each page load.
+My personal website. One static page built with Astro.
+
+**Live:** https://hellomaxlee.github.io/portfolio/
+
+## What it does
+
+- Lists the projects I have built and a set of side quests, each from a Markdown file.
+- Ships almost no client JavaScript. One short inline script in `src/layouts/Base.astro` picks the color palette on each page load.
+- Deploys to GitHub Pages on every push to `main`.
 
 ## Architecture
 
@@ -20,11 +28,19 @@ flowchart LR
     Actions --> Pages[GitHub Pages, served under /portfolio]
 ```
 
-```
+## Stack
+
+`Astro` · `TypeScript` · `Bun` · `GitHub Actions` · `GitHub Pages`
+
+## Run locally
+
+```bash
 bun install
 bun run dev      # http://localhost:4321/portfolio
 bun run check
 bun run build
 ```
 
-To add a project, add a Markdown file to `src/content/projects/`. Project rules are in `AGENTS.md`.
+## Adding a project
+
+Add a Markdown file to `src/content/projects/`. Project rules are in `AGENTS.md`.
