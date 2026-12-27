@@ -30,6 +30,12 @@
   take their line's colour and keep their underline (Max, 2026-11-22). For that the default wheat on paper is the
   wheat ink #83692c (4.6:1 on cream), the same value the rotating palettes use, replacing
   #c9962b (2.4:1).
+- The paper is a near-neutral off-white (Max, 2026-12-27: on a Windows display the cream page read
+  as a yellow tint). The page, card, and rule colours keep their hue and lightness and carry about
+  half the yellow: page #f6f4ee (was #f5f1e6), card #fdfcf9 (was #fffdf7), rule #dedad0 (was
+  #ddd7c5). The page is slightly lighter, so every ink still measures 4.6:1 or better on it (lowest
+  4.7:1). A colour this pale shifts with each display's white point, so less chroma is what keeps
+  it reading as off-white on screens that render warmer than a Mac. The dark theme is unchanged.
 - The side-quest line runs on two tracks and changes track between entries, using the hero map's
   45 degree bends with rounded corners. The text keeps one left edge; only the line and stations
   move. The line opens with a lead-in bend and closes with a terminus bar. The lead-in starts level

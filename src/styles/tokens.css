@@ -12,11 +12,11 @@
 :root {
   color-scheme: light dark;
 
-  --bg: #f5f1e6;
-  --surface: #fffdf7;
+  --bg: #f6f4ee;
+  --surface: #fdfcf9;
   --ink: #232d27;
   --muted: #57665b;
-  --rule: #ddd7c5;
+  --rule: #dedad0;
 
   --sky: #1f3d31;
   --on-sky: #f4f0e3;
