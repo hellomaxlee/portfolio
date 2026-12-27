@@ -3,6 +3,10 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-27
+- The light page drops the remaining warmth and is a neutral off-white: the cream read as a
+  yellow tint. Page, card, and rule colours changed; text contrast is unchanged or better.
+
+## 2026-12-27
 - The light page is a near-neutral off-white in place of cream, so it no longer reads as a yellow
   tint on warmer displays. Page, card, and rule colours changed; contrast is unchanged or better.
 
