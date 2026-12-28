@@ -3,6 +3,10 @@
 Newest first. One dated entry per push.
 
 ## 2026-12-27
+- The StationScope card loses its three-colour outline and looks like the other cards. Its link
+  reads "Website" in place of the domain.
+
+## 2026-12-27
 - The light page drops the remaining warmth and is a neutral off-white: the cream read as a
   yellow tint. Page, card, and rule colours changed; text contrast is unchanged or better.
 
