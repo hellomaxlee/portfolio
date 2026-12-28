@@ -1,10 +1,10 @@
 /*
   Design tokens. Roles before values.
-  Base: paper, ink, muted, rule, in warm cream and bark tones.
+  Base: paper, ink, muted, rule, in neutral off-white and bark tones.
   Ground (--sky): one calm dark colour for the hero and the footer. Pine
   green is the default; the script may swap in one of the --ground-* colours.
   Lines: work, build, quest. Each palette gives a line two values: --map-* for the pine ground
-  (and the dark theme), --paper-* for the cream page. --line-* picks between them by theme.
+  (and the dark theme), --paper-* for the light page. --line-* picks between them by theme.
   The default palette is wheat, terracotta, lake blue; on each page load the script in
   Base.astro may point the lines at three of the --tone-* colours at the end of this file.
   Every --tone-*-ink is 4.6:1 or better on --bg.
@@ -12,11 +12,11 @@
 :root {
   color-scheme: light dark;
 
-  --bg: #f5f1e6;
-  --surface: #fffdf7;
+  --bg: #f5f5f4;
+  --surface: #fdfdfd;
   --ink: #232d27;
   --muted: #57665b;
-  --rule: #ddd7c5;
+  --rule: #dcdcda;
 
   --sky: #1f3d31;
   --on-sky: #f4f0e3;
@@ -77,7 +77,7 @@
 
 /*
   Tones for the rotating line palettes. Each has a value for the pine ground and the dark page,
-  and an -ink value for the cream page. The script in Base.astro assigns three of them to the
+  and an -ink value for the light page. The script in Base.astro assigns three of them to the
   lines on each page load.
 */
 :root {

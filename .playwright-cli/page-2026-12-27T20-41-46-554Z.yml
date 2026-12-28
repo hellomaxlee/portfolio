@@ -1,0 +1,232 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - link "Maxwell Lee" [ref=e5] [cursor=pointer]:
+        - /url: "#top"
+      - navigation "Sections" [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Work" [ref=e9] [cursor=pointer]:
+              - /url: "#about"
+          - listitem [ref=e10]:
+            - link "Projects" [ref=e11] [cursor=pointer]:
+              - /url: "#projects"
+          - listitem [ref=e12]:
+            - link "Side quests" [ref=e13] [cursor=pointer]:
+              - /url: "#quests"
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - heading "I'm Max. I work in economic consulting and build apps as a hobby." [level=1] [ref=e16]
+        - paragraph [ref=e17]: Based in New York. I'm a public transit enthusiast, which explains most of what's on this page.
+        - list [ref=e18]:
+          - listitem [ref=e19]:
+            - link "Email" [ref=e20] [cursor=pointer]:
+              - /url: mailto:maxwelllee12@gmail.com
+          - listitem [ref=e21]:
+            - link "LinkedIn" [ref=e22] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/maxwelllee12/
+          - listitem [ref=e23]:
+            - link "GitHub" [ref=e24] [cursor=pointer]:
+              - /url: https://github.com/hellomaxlee
+      - generic [ref=e26]:
+        - paragraph [ref=e27]: "A transit-style diagram of three lines that all end at New York. Work: Hamilton College, Stockholm, U.S. Treasury, Washington, New York. Things I built: Presidential Word Vectors, Life Dashboard, New York. Side quests: Summer in the Woods, Stockholm, Century Across Holland, U.S. by Amtrak, Washington, New York."
+        - group "Network map" [ref=e28]:
+          - generic [ref=e32]:
+            - generic [ref=e36]: Work
+            - generic [ref=e40]: Things I built
+            - generic [ref=e44]: Side quests
+          - generic [ref=e45]:
+            - link "Hamilton College" [ref=e46] [cursor=pointer]:
+              - /url: "#about"
+              - generic [ref=e48]: Hamilton College
+            - link "Summer in the Woods" [ref=e49] [cursor=pointer]:
+              - /url: "#summer-in-the-woods"
+              - generic [ref=e51]: Summer inthe Woods
+            - 'link "Stockholm: 27 cities, 12 countries" [ref=e52] [cursor=pointer]':
+              - /url: "#european-excursions"
+              - generic [ref=e54]: Stockholm27 cities, 12 countries
+            - link "U.S. Treasury" [ref=e55] [cursor=pointer]:
+              - /url: "#about"
+              - generic [ref=e57]: U.S. Treasury
+            - link "Century Across Holland" [ref=e58] [cursor=pointer]:
+              - /url: "#holland"
+              - generic [ref=e60]: Century Across Holland
+            - link "U.S. by Amtrak" [ref=e61] [cursor=pointer]:
+              - /url: "#amtrak"
+              - generic [ref=e63]: U.S. by Amtrak
+            - 'link "Washington: CFPB, 14 Smithsonian museums" [ref=e64] [cursor=pointer]':
+              - /url: "#smithsonian"
+              - generic [ref=e66]: WashingtonCFPB, 14 Smithsonian museums
+            - link "Presidential Word Vectors" [ref=e67] [cursor=pointer]:
+              - /url: "#presidential-skipgram"
+              - generic [ref=e69]: Presidential Word Vectors
+            - link "Life Dashboard" [ref=e70] [cursor=pointer]:
+              - /url: "#life-dashboard"
+              - generic [ref=e72]: Life Dashboard
+            - 'link "New York: Brattle, StationScope, Hide and Seek" [ref=e73] [cursor=pointer]':
+              - /url: "#stationscope"
+              - generic [ref=e75]: New YorkBrattle, StationScope, Hide and Seek
+  - main [ref=e76]:
+    - region "Work" [ref=e77]:
+      - generic [ref=e78]:
+        - heading "Work" [level=2] [ref=e79]: Work
+        - img "Max Lee" [ref=e81]
+      - generic [ref=e82]:
+        - paragraph [ref=e83]:
+          - text: I'm an analyst at
+          - link "The Brattle Group" [ref=e84] [cursor=pointer]:
+            - /url: https://www.brattle.com/
+          - text: ", an economic consulting firm, and work on complex competition, consumer protection, and transportation litigation cases. Much of that draws on cutting-edge data science and engineering techniques. I also help the firm test where AI tools are worth using."
+        - paragraph [ref=e85]:
+          - text: Before that I spent one summer at the
+          - link "Consumer Financial Protection Bureau" [ref=e86] [cursor=pointer]:
+            - /url: https://www.consumerfinance.gov/
+          - text: ", through a"
+          - link "Princeton University" [ref=e87] [cursor=pointer]:
+            - /url: https://citp.princeton.edu/programs/siegel-pit-summer-fellowship/2024-student-bios
+          - text: technology policy fellowship, and another at the
+          - link "Treasury" [ref=e88] [cursor=pointer]:
+            - /url: https://home.treasury.gov/
+          - text: . Both federal roles were during the Biden presidency. I studied economics, math, and statistics at
+          - link "Hamilton College" [ref=e89] [cursor=pointer]:
+            - /url: https://www.hamilton.edu/
+          - text: .
+    - region "Things I've built" [ref=e90]:
+      - heading "Things I've built" [level=2] [ref=e91]: Things I've built
+      - generic [ref=e93]:
+        - article [ref=e94]:
+          - generic [ref=e95]:
+            - heading "StationScope" [level=3] [ref=e96]
+            - paragraph [ref=e97]:
+              - generic [ref=e98]: "7"
+              - generic [ref=e99]: cities mapped
+            - paragraph [ref=e101]: A web app for picking a neighborhood to rent in by its transit. It recommends a neighborhood after you enter an address you go to often, such as an office, and answer a few questions. It maps subway and commuter rail, along with buses, ferries, and other local transit, in New York, Chicago, D.C., San Francisco, Boston, Philadelphia, and Los Angeles. The first version won two prizes worth $1,050 at HackNYU, New York University’s hackathon, in November 2025.
+            - list [ref=e102]:
+              - listitem [ref=e103]:
+                - link "stationscope.app" [ref=e104] [cursor=pointer]:
+                  - /url: https://stationscope.app
+        - article [ref=e105]:
+          - generic [ref=e106]:
+            - heading "Presidential Word Vectors" [level=3] [ref=e107]
+            - paragraph [ref=e109]: Three Word2Vec models, one each for Reagan, Obama, and Trump, trained on their State of the Union, inaugural, and farewell speeches. Word2Vec learns which words appear near each other, so it can tell which words a speaker uses in similar contexts. Given a word such as “economy”, the app ranks each president’s vocabulary by cosine similarity, a measure of how closely two word vectors point the same way, and shows the top five with their scores. Each list then goes to a language model through OpenAI’s API, which returns a short interpretation. It was a final project for Math 356, Statistical Methods in Machine Learning, at Hamilton College.
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - link "Code" [ref=e112] [cursor=pointer]:
+                  - /url: https://github.com/hellomaxlee/presidential-skipgram
+        - article [ref=e113]:
+          - generic [ref=e114]:
+            - heading "Life Dashboard" [level=3] [ref=e115]
+            - paragraph [ref=e117]: An LED panel on my wall that turns my own data into pixel art. A Python service pulls sleep and workouts from Apple Health, my reading list from Goodreads, the weather, and live subway delays, and draws each as a 64×64 screen.
+            - list [ref=e118]:
+              - listitem [ref=e119]:
+                - 'img "Today: 7.4 hours of sleep, workout done, 8,412 steps" [ref=e120]'
+              - listitem [ref=e121]:
+                - 'img "Weather: 57 degrees and cloudy, with an hourly forecast" [ref=e122]'
+              - listitem [ref=e123]:
+                - 'img "Week: two of three workouts, drawn as planets" [ref=e124]'
+              - listitem [ref=e125]:
+                - 'img "Month: a calendar colored by each day''s wins" [ref=e126]'
+              - listitem [ref=e127]:
+                - 'img "A monthly feature page: the moon over water" [ref=e128]'
+              - listitem [ref=e129]:
+                - 'img "Books: a shelf showing 3 of 12 read this year" [ref=e130]'
+              - listitem [ref=e131]:
+                - img "A sun with a check mark, part of the workout celebration" [ref=e132]
+              - listitem [ref=e133]:
+                - img "Workout done, with sparkles" [ref=e134]
+            - list [ref=e135]:
+              - listitem [ref=e136]:
+                - link "Code" [ref=e137] [cursor=pointer]:
+                  - /url: https://github.com/hellomaxlee/life-dashboard
+    - region "Side quests" [ref=e138]:
+      - generic [ref=e139]:
+        - heading "Side quests" [level=2] [ref=e140]: Side quests
+        - paragraph [ref=e142]: I like giving trips rules and goals. Most of them involve public transit. As I've gotten older I also take the occasional one with no plan at all, which I hear is how a lot of people travel.
+      - list [ref=e143]:
+        - listitem [ref=e144]:
+          - img [ref=e145]
+          - heading "A Summer in the Woods" [level=3] [ref=e147]
+          - paragraph [ref=e148]:
+            - generic [ref=e149]: "8"
+            - generic [ref=e150]: laps of the same 8-mile trail
+          - paragraph [ref=e152]:
+            - text: I spent an 8-week summer working at
+            - link "Rhode Island’s national wildlife refuges" [ref=e153] [cursor=pointer]:
+              - /url: https://en.wikipedia.org/wiki/Rhode_Island_National_Wildlife_Refuge_Complex
+            - text: and living alone in a house in the woods by a pond, without a car. I ran the same trail every week, kayaked, read six books, and cooked a great deal of oatmeal.
+          - img [ref=e154]
+        - listitem [ref=e156]:
+          - heading "European Excursions" [level=3] [ref=e157]
+          - paragraph [ref=e158]:
+            - generic [ref=e159]: "27"
+            - generic [ref=e160]: cities and towns in 12 countries
+          - paragraph [ref=e162]: "During a semester in Stockholm I traveled on a budget over long weekends and gave myself three tasks at most stops: reach the highest natural point, visit the public library, and eat a local specialty. In Malmö the highest point turned out to be a few houses at the edge of town."
+          - img [ref=e163]
+        - listitem [ref=e165]:
+          - heading "Century Across Holland" [level=3] [ref=e166]
+          - paragraph [ref=e167]:
+            - generic [ref=e168]: "100"
+            - generic [ref=e169]: miles by bike in three days
+          - paragraph [ref=e171]: One of those trips was a loop from Amsterdam through The Hague, Rotterdam, and Gouda on a rented touring bike. The wind on the first day was loud enough that I thought about earplugs.
+          - img [ref=e172]
+        - listitem [ref=e174]:
+          - heading "Around the U.S. by Amtrak" [level=3] [ref=e175]
+          - paragraph [ref=e176]:
+            - generic [ref=e177]: "9"
+            - generic [ref=e178]: nights sleeping in a train seat
+          - paragraph [ref=e180]:
+            - text: Over one winter break a friend and I circled the country on an
+            - link "Amtrak rail pass" [ref=e181] [cursor=pointer]:
+              - /url: https://www.amtrak.com/usa-rail-pass
+            - text: ", which allows ten rides in thirty days. We went down the East Coast to Florida, across the South from New Orleans to Los Angeles, up the Pacific coast to Seattle, and back through Minneapolis and Chicago: twelve legs in all, ten on the pass and two on separate tickets, starting and ending in Philadelphia. The longest single ride, New Orleans to Los Angeles, took about 48 hours."
+          - img [ref=e182]
+        - listitem [ref=e184]:
+          - heading "Every Open Smithsonian" [level=3] [ref=e185]
+          - paragraph [ref=e186]:
+            - generic [ref=e187]: "14"
+            - generic [ref=e188]: Smithsonian museums
+          - paragraph [ref=e190]:
+            - text: I got to D.C. two weeks before a summer fellowship started and visited all 14
+            - link "Smithsonian museums" [ref=e191] [cursor=pointer]:
+              - /url: https://www.si.edu/museums
+            - text: that were open in the area.
+          - img [ref=e192]
+        - listitem [ref=e194]:
+          - heading "Hide and Seek in New York City" [level=3] [ref=e195]
+          - paragraph [ref=e196]:
+            - generic [ref=e197]: 4h 30m
+            - generic [ref=e198]: winning hiding time, bonuses included
+          - paragraph [ref=e200]:
+            - text: Three friends and I played hide and seek across the subway, two against two, using the home edition of the game show
+            - link "Jet Lag" [ref=e201] [cursor=pointer]:
+              - /url: https://nebula.tv/jetlag
+            - text: . My team won, and we found the other pair by tracing a red ramen bowl in one of their photos to a restaurant in Long Island City.
+  - contentinfo [ref=e202]:
+    - generic [ref=e203]:
+      - heading "Get in touch" [level=2] [ref=e204]
+      - list [ref=e205]:
+        - listitem [ref=e206]:
+          - link "Email" [ref=e207] [cursor=pointer]:
+            - /url: mailto:maxwelllee12@gmail.com
+        - listitem [ref=e208]:
+          - link "LinkedIn" [ref=e209] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/maxwelllee12/
+        - listitem [ref=e210]:
+          - link "GitHub" [ref=e211] [cursor=pointer]:
+            - /url: https://github.com/hellomaxlee
+      - paragraph [ref=e212]: © 2026 Maxwell Lee
+  - generic [ref=e215]:
+    - button "Menu" [ref=e216]:
+      - img [ref=e218]
+      - generic: Menu
+    - button "Inspect" [ref=e222]:
+      - img [ref=e224]
+      - generic: Inspect
+    - button "Audit" [ref=e226]:
+      - img [ref=e228]
+      - generic: Audit
+    - button "Settings" [ref=e231]:
+      - img [ref=e233]
+      - generic: Settings

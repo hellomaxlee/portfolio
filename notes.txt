@@ -30,6 +30,12 @@
   take their line's colour and keep their underline (Max, 2026-11-22). For that the default wheat on paper is the
   wheat ink #83692c (4.6:1 on cream), the same value the rotating palettes use, replacing
   #c9962b (2.4:1).
+- The paper is a neutral off-white, not cream (Max, 2026-12-27: the cream page read as the yellow
+  tint associated with AI-generated images and templates). Page #f5f5f4 (was #f5f1e6), card
+  #fdfdfd (was #fffdf7), rule #dcdcda (was #ddd7c5). The page is slightly lighter than the cream
+  was, so every ink still measures 4.6:1 or better on it (lowest 4.7:1). Where these notes say
+  cream for the page, read the off-white. Text on the dark grounds keeps its warm tone, and the
+  dark theme is unchanged.
 - The side-quest line runs on two tracks and changes track between entries, using the hero map's
   45 degree bends with rounded corners. The text keeps one left edge; only the line and stations
   move. The line opens with a lead-in bend and closes with a terminus bar. The lead-in starts level
@@ -55,8 +61,8 @@
   `prefers-reduced-motion`.
 - On the wide map the Summer in the Woods stop is raised and Hamilton College lowered so their
   labels do not crowd each other (Max, 2026-11-20).
-- Only cards whose number says something carry one. StationScope is the featured card: a plain card whose outline runs through the three line
-  colours (Max, 2026-11-22: the dark ground and glow were an eyesore).
+- Only cards whose number says something carry one. No card is featured: StationScope
+  has the same plain outline as the others, and its link reads "Website" (Max, 2026-12-27).
 - Career appears as two short paragraphs, not a list. The employer is named once.
 - Self-contained: outside links are LinkedIn, GitHub, Max's own apps, the organisations named in
   the work paragraph, and context links (Max, 2026-11-21): a named thing a stranger may not know
